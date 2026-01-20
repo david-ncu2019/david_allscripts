@@ -1,0 +1,23 @@
+# Ignore everything
+*
+*/
+
+# Allow only .ipynb files
+!*.ipynb
+!*/
+!.gitignore
+
+# Ignore checkpoints and lock files
+*checkpoint*
+*.lock
+*.gdb
+*.tif
+*.png
+*.jpeg
+*.jpg
+*.gif
+*.bat
+*.rar
+*.gz
+*.zip
+*.7z
